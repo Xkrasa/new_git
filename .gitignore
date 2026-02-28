@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Node
+node_modules/
+package-lock.json
+
+# Project specific
+*.pptx
+*.mp4
+*.zip
+output/
+ppt_images/
+resume_unpacked/
+.env
+.agent/
+.agents/
+.claude/
+.cursor/
+.kiro/
+.qwen/
+.trae/
+.windsurf/
+
+# Keep only skill files
+!*.skill
+
+# Temporary files
+*.log
+*.tmp
+test.py
+create_resume*.js
+create_resume*.py
+optimize_resume*.py
+generate_ppt.js
+slides.json
+image_keywords.json
+skills-lock.json
+CLAUDE_副本.md
